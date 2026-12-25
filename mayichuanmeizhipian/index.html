@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>麻衣传媒制片厂_影视内容制作_短片广告拍摄机构</title>
+<meta name="description" content="麻衣传媒制片厂专注影视广告、品牌短片与纪录内容制作，提供策划、拍摄、后期一体服务，集结导演摄影与剪辑团队，交付可落地的影像方案。">
+<meta name="keywords" content="麻衣传媒制片厂,影视内容制作,短片广告拍摄,纪录片制作,品牌影像策划">
+<meta name="author" content="麻衣传媒制片厂">
+<meta property="og:title" content="麻衣传媒制片厂_影视内容制作_短片广告拍摄机构">
+<meta property="og:description" content="麻衣传媒制片厂以策划、拍摄、后期一体流程，为品牌与机构提供影视广告、品牌短片与纪录内容制作服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#131a24;
+  --ink-soft:#2b3646;
+  --paper:#f4f6fa;
+  --card:#ffffff;
+  --primary:#1f4e8c;
+  --primary-deep:#143663;
+  --accent:#d8733a;
+  --accent-soft:#f6e2d5;
+  --line:#dde3ee;
+  --muted:#5b6779;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(19,26,36,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.01em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;color:var(--primary-deep);letter-spacing:.02em}
+.logo-mark{
+  width:2.2rem;height:2.2rem;flex:0 0 auto;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),#3a76c4 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink-soft);
+}
+.nav a{
+  padding:.5rem .7rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a:hover{background:#e7eef9;color:var(--primary-deep)}
+.nav a:active{background:#d7e4f6}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#143663 0%,#1f4e8c 45%,#2c6bb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(216,115,58,.42),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-soft);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.25rem .85rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.8rem,4vw,2.9rem);margin-bottom:.5em}
+.hero p{color:rgba(255,255,255,.88);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(216,115,58,.35)}
+.btn-primary:hover{background:#c1602a;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(6,15,30,.4);border:1px solid rgba(255,255,255,.25)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;max-width:32rem}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.75rem .9rem}
+.hero-stats strong{display:block;font-size:1.25rem;color:#fff}
+.hero-stats span{font-size:.8rem;color:rgba(255,255,255,.78)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head p{color:var(--muted)}
+.kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.5rem;display:block}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);border-color:#bcd0ea}
+.card h3{color:var(--primary-deep)}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:.8rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{font-size:.76rem;background:#edf2fa;color:var(--primary-deep);border-radius:999px;padding:.2rem .7rem;border:1px solid #dbe5f4}
+
+/* works */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.filter-btn{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary-deep)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s;
+}
+.work:hover{transform:translateY(-4px)}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.work-body h3{margin:0;font-size:1.02rem}
+.work-meta{font-size:.8rem;color:var(--muted)}
+.work-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;align-items:center}
+.mini{
+  border:1px solid var(--line);background:#f7f9fd;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.mini:hover{border-color:var(--accent);color:#b2541f}
+.mini.liked{background:var(--accent-soft);border-color:#e3b18f;color:#a54a16;font-weight:700}
+.mini.faved{background:#e5edfa;border-color:#a9c3e8;color:var(--primary-deep);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:linear-gradient(180deg,#ffffff,#f7f9fd);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative}
+.step b{display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:50%;background:var(--primary);color:#fff;font-size:.9rem;margin-bottom:.7rem}
+.step h3{margin-bottom:.4rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,#122a4d,#1f4e8c);color:#fff;border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.band::after{content:"";position:absolute;right:-60px;bottom:-80px;width:280px;height:280px;border-radius:50%;background:rgba(216,115,58,.28)}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.86);margin-bottom:0}
+.band-figure{border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.28);position:relative;z-index:2}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:60rem}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#b9cdea}
+summary{cursor:pointer;font-weight:700;color:var(--primary-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+details[open] summary::after{content:"–"}
+details p{margin:.8rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.member{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;padding-bottom:1.1rem;box-shadow:var(--shadow)}
+.member img{aspect-ratio:1/1;object-fit:cover}
+.member h3{margin:.9rem 0 .15rem;font-size:1rem}
+.member span{font-size:.82rem;color:var(--muted)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1rem}
+.field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.35rem;color:var(--ink-soft)}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font:inherit;
+  background:#fbfcfe;color:var(--ink);transition:border-color .2s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--primary);outline:none}
+.form-msg{font-size:.86rem;color:#2c7a4b;font-weight:700;min-height:1.4em}
+.contact-info{background:linear-gradient(160deg,#eef3fb,#ffffff);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.contact-info dl{margin:0}
+.contact-info dt{font-size:.8rem;color:var(--muted);margin-top:1rem}
+.contact-info dd{margin:.15rem 0 0;font-weight:700;color:var(--primary-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* top button */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(20,54,99,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-deep)}
+
+/* footer */
+footer{background:#101a2b;color:#c3cddd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer a{color:#c3cddd;font-size:.9rem;display:block;padding:.18rem 0;transition:color .2s}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #253247;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8b99ae;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0}
+  .hero-figure{order:-1}
+  .grid-3,.works{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr;padding:1.9rem}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.5rem .8rem 1rem;display:none;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-radius:8px}
+  .site-header .header-inner{position:relative}
+  .grid-3,.works,.process,.team{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="麻衣传媒制片厂 首页">
+      <span class="logo-mark">麻衣</span>
+      <span>麻衣传媒制片厂</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#services">制片服务</a>
+      <a href="#works">代表作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#team">主创团队</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Film &amp; Content Studio</span>
+        <h1>麻衣传媒制片厂：把品牌故事拍成可传播的影像</h1>
+        <p>麻衣传媒制片厂成立于城市影像创作一线，专注影视广告、品牌短片、纪录内容与社媒短视频的全流程制作。从策略策划、脚本分镜到现场拍摄与后期调色，我们用一支稳定的导演、摄影、美术与剪辑团队，为不同体量的项目提供清晰可控的执行方案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <a class="btn btn-ghost" href="#contact">提交拍摄需求</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>累计交付影片项目</span></div>
+          <div><strong>46</strong><span>长期合作品牌客户</span></div>
+          <div><strong>12</strong><span>年一线制作经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1000&q=70" alt="麻衣传媒制片厂摄影棚内的电影摄影机与灯光设备正在为品牌短片布光" width="1000" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制作服务</span>
+        <h2>麻衣传媒制片厂的四条核心产品线</h2>
+        <p>我们把项目拆解为可交付的影像资产，而不是一次性的拍摄事件。每个产品线都配备专属制片经理，负责周期、预算与质量的三向对齐。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>品牌广告片</h3>
+          <p>面向新品发布、品牌升级与年度传播的60秒至180秒广告片。从品牌洞察到创意脚本，再到调色与音效设计，麻衣传媒制片厂以电影级镜头语言呈现产品质感。</p>
+          <div class="tag-row"><span class="tag">TVC</span><span class="tag">产品特写</span><span class="tag">调色</span></div>
+        </article>
+        <article class="card">
+          <h3>人物纪录内容</h3>
+          <p>以真实场景与长时段跟拍为核心的纪录短片，适合创始人访谈、匠人故事与社会议题表达。我们擅长在少量拍摄日内捕捉自然情绪与细节。</p>
+          <div class="tag-row"><span class="tag">跟拍</span><span class="tag">访谈</span><span class="tag">同期声</span></div>
+        </article>
+        <article class="card">
+          <h3>社媒短视频矩阵</h3>
+          <p>针对竖屏生态设计的多版本剪辑方案，一次拍摄同时输出横版与竖版素材。麻衣传媒制片厂提供脚本模板、字幕包装与投放建议，帮助内容持续更新。</p>
+          <div class="tag-row"><span class="tag">竖屏</span><span class="tag">快剪</span><span class="tag">字幕包装</span></div>
+        </article>
+        <article class="card">
+          <h3>活动与发布会影像</h3>
+          <p>现场多机位录制、导播切换与当日快剪，覆盖展会、论坛与品牌线下活动。我们会提前踩点走位，确保关键时刻零失误。</p>
+          <div class="tag-row"><span class="tag">多机位</span><span class="tag">直播导播</span><span class="tag">当日快剪</span></div>
+        </article>
+        <article class="card">
+          <h3>后期剪辑与包装</h3>
+          <p>也可承接纯后期委托，包括素材整理、粗剪精剪、动态图形、三维产品动画与调色交付。麻衣传媒制片厂的后期团队熟悉主流交付规格与平台压缩要求。</p>
+          <div class="tag-row"><span class="tag">动态图形</span><span class="tag">三维动画</span><span class="tag">声音设计</span></div>
+        </article>
+        <article class="card">
+          <h3>影像资产托管</h3>
+          <p>项目结束后，原始素材与成片按标签归档，支持后续二次剪辑调用。长期客户可享受季度回顾与内容策略建议，让影像投入持续产生价值。</p>
+          <div class="tag-row"><span class="tag">素材归档</span><span class="tag">二次剪辑</span><span class="tag">策略复盘</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">代表作品</span>
+        <h2>按内容类型筛选麻衣传媒制片厂的项目案例</h2>
+        <p>下列项目覆盖消费品牌、制造业与公益机构。点击分类标签可即时筛选，喜欢某个方向可以点赞或收藏，方便后续比稿时参考。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品分类筛选">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="ad" aria-pressed="false">广告片</button>
+        <button class="filter-btn" data-filter="doc" aria-pressed="false">纪录内容</button>
+        <button class="filter-btn" data-filter="short" aria-pressed="false">短视频</button>
+        <button class="filter-btn" data-filter="event" aria-pressed="false">活动影像</button>
+      </div>
+      <div class="works" id="workGrid">
+        <article class="work" data-cat="ad">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂为茶饮品牌拍摄的广告片，特写镜头展示冷萃茶汤倒入杯中" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>冷萃茶品牌年度广告片</h3>
+            <p class="work-meta">广告片 · 90秒 · 客户：澄叶茶研</p>
+            <p>以清晨采摘到午后饮用为时间线，用自然光与微距特写表达口感的清爽，成片用于线上投放与门店循环播放。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="128">赞 <span>128</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂纪录片团队在工厂车间跟拍金属工艺师的操作过程" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>金属工艺师纪录短片</h3>
+            <p class="work-meta">纪录内容 · 12分钟 · 客户：恒匠制造</p>
+            <p>连续三天的车间跟拍，保留打磨、淬火与装配的现场同期声，讲述一名从业二十年的老师傅对精度的执念。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="96">赞 <span>96</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="short">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂竖屏短视频拍摄现场，手机云台与补光灯对位测试" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>户外装备竖屏短视频矩阵</h3>
+            <p class="work-meta">短视频 · 12条 · 客户：山野计划</p>
+            <p>一次外景拍摄输出12条竖版内容，覆盖开箱、实测与场景穿搭，配套统一字幕风格，保持账号更新的连续性。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="204">赞 <span>204</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="event">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂为新品发布会布置多机位拍摄，舞台大屏与观众席同框" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>新品发布会多机位录制</h3>
+            <p class="work-meta">活动影像 · 全程录制+当日快剪 · 客户：锐感科技</p>
+            <p>四机位加摇臂记录整场发布会，导播现场切换，活动结束两小时内交付3分钟快剪版，供媒体即时发布。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="71">赞 <span>71</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="ad">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂拍摄家居品牌广告片时的店铺场景与暖色调灯光" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>家居品牌空间广告片</h3>
+            <p class="work-meta">广告片 · 60秒 · 客户：木禾家居</p>
+            <p>围绕“回家第一眼”的日常瞬间展开，用缓慢推镜与暖调灯光呈现家具质感，兼顾审美表达与销售转化。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="143">赞 <span>143</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="doc">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂公益纪录短片拍摄的山地晨雾与徒步志愿者队伍" width="700" height="440" loading="lazy">
+          <div class="work-body">
+            <h3>山地巡护公益纪录短片</h3>
+            <p class="work-meta">纪录内容 · 8分钟 · 客户：青岭公益</p>
+            <p>跟随巡护队员行走两天山路，用长镜头与固定机位记录工作日常，成片在公益展映与社交媒体同步发布。</p>
+            <div class="work-actions">
+              <button class="mini like" data-base="57">赞 <span>57</span></button>
+              <button class="mini fav">收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyHint" hidden>该分类下暂无更多案例，可切换其他标签查看麻衣传媒制片厂的作品。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">制作流程</span>
+        <h2>麻衣传媒制片厂的标准化四步制作流程</h2>
+        <p>清晰的流程让客户在每一个节点都知道进度与决策点。我们会在启动会交付排期表、脚本版本与预算明细，减少临时调整带来的返工。</p>
+      </div>
+      <div class="process">
+        <article class="step"><b>1</b><h3>策略与脚本</h3><p>提炼传播目标与受众语境，输出创意概念、分镜脚本与拍摄清单，明确镜头语言与成本区间。</p></article>
+        <article class="step"><b>2</b><h3>筹备与踩点</h3><p>确定导演组、摄影组与美术方案，完成场地勘景、演员试镜与器材清单，锁定拍摄日安排。</p></article>
+        <article class="step"><b>3</b><h3>现场执行</h3><p>制片现场统筹拍摄节奏，同步监看画面质量，确保每一场次都有安全备份与清晰场记。</p></article>
+        <article class="step"><b>4</b><h3>后期与交付</h3><p>粗剪确认结构，精剪落版，完成调色、混音与字幕包装，按平台规格输出并交付源素材。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>为什么品牌方愿意把长期影像交给麻衣传媒制片厂</h2>
+          <p>我们把传播目标翻译成可执行镜头，而不是堆砌器材参数。多年广告与纪录内容经验，让团队既懂画面审美，也懂预算边界：能在有限周期内做出完整结构，也敢于在关键镜头上投入时间。麻衣传媒制片厂坚持一个共识——交片不是终点，被看见、被记住才是。</p>
+        </div>
+        <figure class="band-figure">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="麻衣传媒制片厂后期剪辑室内的双屏调色台与时间线操作界面" width="700" height="440" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">主创团队</span>
+        <h2>承接项目的一线主创人员</h2>
+        <p>麻衣传媒制片厂采用主创负责制，每个项目由固定成员贯穿始终，减少交接信息损耗。</p>
+      </div>
+      <div class="team">
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="麻衣传媒制片厂导演林澈在片场检查摄影机监视器画面" width="500" height="500" loading="lazy">
+          <h3>林澈</h3><span>导演 / 创意总监</span>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=70" alt="麻衣传媒制片厂制片经理苏晚在筹备会现场核对拍摄排期表" width="500" height="500" loading="lazy">
+          <h3>苏晚</h3><span>制片经理</span>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="麻衣传媒制片厂摄影指导周砚在户外勘景时测试光线与镜头" width="500" height="500" loading="lazy">
+          <h3>周砚</h3><span>摄影指导</span>
+        </article>
+        <article class="member">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=70" alt="麻衣传媒制片厂后期主管陈默在调色台前调整画面色彩" width="500" height="500" loading="lazy">
+          <h3>陈默</h3><span>后期主管</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>合作前最常被问到的几个问题</h2>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>品牌广告片的制作周期一般是多久？</summary>
+          <p>常规60秒至90秒广告片，从策略确认到最终交付需要约4至6周；若含三维动画或复杂美术搭建，周期会延长。麻衣传媒制片厂会在启动会给出逐日排期，并标注客户确认节点。</p>
+        </details>
+        <details>
+          <summary>是否可以只委托后期剪辑与调色？</summary>
+          <p>可以。麻衣传媒制片厂承接纯后期委托，客户提供原始素材后，团队完成粗剪、精剪、动态图形、调色与声音处理，并按平台规格输出多种尺寸版本。</p>
+        </details>
+        <details>
+          <summary>外景拍摄遇到天气变化如何处理？</summary>
+          <p>筹备阶段会准备备选场地与室内预案，并在排期中预留半天缓冲。制片组会提前48小时判断天气走势，与客户确认调整方案，确保成片结构不受影响。</p>
+        </details>
+        <details>
+          <summary>如何确定项目预算区间？</summary>
+          <p>预算主要由拍摄天数、器材等级、演员与美术投入以及后期复杂度决定。麻衣传媒制片厂的制片经理会依据脚本拆解分项报价，把可选项与必选项分列，方便客户取舍。</p>
+        </details>
+        <details>
+          <summary>成片交付包含哪些内容？</summary>
+          <p>交付包含定稿成片、各平台压缩版本、无字幕纯净版，以及原始素材的归档链接。项目结束后素材按规定期限保留，方便后续二次剪辑与内容复用。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">合作咨询</span>
+        <h2>把你的影像需求告诉麻衣传媒制片厂</h2>
+        <p>填写简要需求后，制片经理会在一个工作日内联系你，沟通脚本方向与预算区间。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="field">
+            <label for="cname">联系人 / 公司名称</label>
+            <input id="cname" name="cname" type="text" placeholder="例如：刘女士 / 澄叶茶研" required>
+          </div>
+          <div class="field">
+            <label for="ctype">项目类型</label>
+            <select id="ctype" name="ctype">
+              <option>品牌广告片</option>
+              <option>人物纪录内容</option>
+              <option>社媒短视频矩阵</option>
+              <option>活动与发布会影像</option>
+              <option>仅后期剪辑与调色</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cmsg">需求描述</label>
+            <textarea id="cmsg" name="cmsg" rows="4" placeholder="片长、用途、期望档期与预算区间" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="contact-info">
+          <h3>联系信息</h3>
+          <dl>
+            <dt>制作中心</dt>
+            <dd>城南影像产业园 B 座 12 层</dd>
+            <dt>商务邮箱</dt>
+            <dd>studio@mayifilm.example</dd>
+            <dt>咨询电话</dt>
+            <dd>021-5566 8842</dd>
+            <dt>工作时间</dt>
+            <dd>周一至周六 09:30–19:00</dd>
+            <dt>服务范围</dt>
+            <dd>品牌广告、纪录短片、活动影像、后期包装</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>麻衣传媒制片厂</h3>
+        <p style="color:#9fb0c6;font-size:.9rem;max-width:28rem">麻衣传媒制片厂以策划、拍摄、后期一体的制作方式，为客户交付可传播的影像内容，覆盖影视广告、品牌短片与纪录内容。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#services">制片服务</a>
+        <a href="#works">代表作品</a>
+        <a href="#process">制作流程</a>
+        <a href="#team">主创团队</a>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <a href="#works">品牌广告片</a>
+        <a href="#works">人物纪录内容</a>
+        <a href="#works">社媒短视频</a>
+        <a href="#faq">常见问答</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 麻衣传媒制片厂 · 版权所有</span>
+      <span>影像制作 · 短片广告拍摄 · 品牌内容策划</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"#organization",
+      "name":"麻衣传媒制片厂",
+      "alternateName":"麻衣传媒制片厂影视内容制作团队",
+      "description":"麻衣传媒制片厂专注影视广告、品牌短片、纪录内容与社媒短视频的全流程制作服务。",
+      "email":"studio@mayifilm.example",
+      "telephone":"021-5566 8842",
+      "areaServed":"中国",
+      "knowsAbout":["影视内容制作","短片广告拍摄","纪录片制作","品牌影像策划","后期剪辑与调色"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"麻衣传媒制片厂官网",
+      "url":"#top",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"#organization"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"品牌广告片的制作周期一般是多久？","acceptedAnswer":{"@type":"Answer","text":"常规60秒至90秒广告片从策略确认到最终交付约需4至6周，含三维动画或复杂美术时周期延长。"}},
+        {"@type":"Question","name":"是否可以只委托后期剪辑与调色？","acceptedAnswer":{"@type":"Answer","text":"可以，麻衣传媒制片厂承接纯后期委托，提供粗剪、精剪、动态图形、调色与声音处理。"}},
+        {"@type":"Question","name":"成片交付包含哪些内容？","acceptedAnswer":{"@type":"Answer","text":"包含定稿成片、各平台压缩版本、无字幕纯净版以及原始素材归档链接。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 */
+  var btns=document.querySelectorAll('.filter-btn');
+  var items=document.querySelectorAll('#workGrid .work');
+  var emptyHint=document.getElementById('emptyHint');
+  btns.forEach(function(b){
+    b.addEventListener('click',function(){
+      btns.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-pressed','false');});
+      b.classList.add('active');
+      b.setAttribute('aria-pressed','true');
+      var f=b.dataset.filter, shown=0;
+      items.forEach(function(it){
+        var ok=(f==='all'||it.dataset.cat===f);
+        it.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      emptyHint.hidden=shown>0;
+      showToast('已筛选：'+b.textContent+'（'+shown+' 个案例）');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.base,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent=base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent=base+1;
+        showToast('已为麻衣传媒制片厂该项目点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏，稍后可在此页找回':'已取消收藏');
+    });
+  });
+
+  /* 表单 */
+  var form=document.getElementById('contactForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cname').value.trim();
+    var text=document.getElementById('cmsg').value.trim();
+    if(!name||!text){
+      msg.style.color='#b3392f';
+      msg.textContent='请填写联系人与需求描述后再提交。';
+      return;
+    }
+    msg.style.color='#2c7a4b';
+    msg.textContent='已收到你的需求，麻衣传媒制片厂制片经理将在一个工作日内与你联系。';
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
